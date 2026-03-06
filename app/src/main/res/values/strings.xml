@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Lista Comida</string>
+    //Comida
+    <string name="desayuno">Desayunos en Familia</string>
+    <string name="hamburguer">Hamburguesa extra grande</string>
+    <string name="pizza">Pizzas a la Orden</string>
+    <string name="postre">Disfruta de los postres</string>
+    <string name="pozole">Cualquier día es noche Mexicana con un rico Pozole</string>
+    <string name="tacos">Tacos de Guisado</string>
+    //Precio de la comida
+    <string name="precio1">$90.00</string>
+    <string name="precio2">$120.00</string>
+    <string name="precio3">$199.00</string>
+    <string name="precio4">$75.00</string>
+    <string name="precio5">$100.00</string>
+    <string name="precio6">$35.00</string>
+    //Oferta de la comida
+    <string name="oferta1">¡Segundo a mitad de precio!</string>
+    <string name="oferta2">Descuento del 10%</string>
+    <string name="oferta3">Descuento del 20%</string>
+    <string name="oferta4">Viernes 2x1</string>
+    <string name="oferta5">¡Lunes 2x1!</string>
+    <string name="oferta6"> 3 x 90$ </string>
+
+
+
+</resources>
